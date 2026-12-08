@@ -1,0 +1,17 @@
+# 個人的にpushしないもの
+memo.txt
+
+# OS・エディタ固有のファイル
+.DS_Store
+Thumbs.db
+.vscode/
+
+# 環境変数・機密情報
+.env
+.env.local
+
+# パッケージ・ビルド成果物
+node_modules/
+dist/
+build/
+*.log
