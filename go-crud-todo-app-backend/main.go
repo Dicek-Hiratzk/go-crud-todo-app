@@ -70,6 +70,7 @@ func (s *TodoStore) DeleteTodo(id int) error {
 	return errors.New("削除対象が見つかりません")
 }
 
+// メモリアドレスではなく年月日で表示するためのメソッド
 func (t Todo) String() string {
 	due := "なし"
 	if t.DueDate != nil {
