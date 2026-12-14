@@ -1,5 +1,6 @@
 # 個人的にpushしないもの
 memo.txt
+go-crud-todo-app-backend/backup
 
 # OS・エディタ固有のファイル
 .DS_Store
